@@ -16,9 +16,9 @@ Rev1.0B
 
 
 ## PCB Artwork
-Rev0.5b  
-![Rev5b converter pcb_art 1](https://github.com/antarcticlion/RGBHV_RGBS_CONV/blob/master/10B_SIDEA.png)  
-![Rev5b converter pcb_art 2](https://github.com/antarcticlion/RGBHV_RGBS_CONV/blob/master/10B_SIDEB.png)  
+Rev1.0C  
+![Rev10C converter pcb_art 1](https://github.com/antarcticlion/RGBHV_RGBS_CONV/blob/master/10C_SIDEA.png)  
+![Rev10C converter pcb_art 2](https://github.com/antarcticlion/RGBHV_RGBS_CONV/blob/master/10C_SIDEB.png)  
   
   
 
