@@ -1,6 +1,6 @@
 
 # Release note
-## Rev 1.0B release
+## Rev 1.0C release
 2021/JUL/09  
 RGBSへの音声パターンカット
 レギュレータバリエーションの追加
