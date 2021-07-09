@@ -1,6 +1,11 @@
 
 # Release note
 ## Rev 1.0B release
+2021/JUL/09  
+RGBSへの音声パターンカット
+レギュレータバリエーションの追加
+
+## Rev 1.0B release
 2021/MAY/11  
 3.3Vレギュレータによる電源安定化
 3.3V駆動の5VトレラントCMOSロジックでGBS出力の無調整化(SN74AHC86推奨)
