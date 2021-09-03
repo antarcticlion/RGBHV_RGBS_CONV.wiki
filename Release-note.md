@@ -1,5 +1,12 @@
 
 # Release note
+
+## Rev 1.0D release
+2021/JUL/29
+DIN8コネクタのバグFIX
+2021/AUG/24
+ケーブル中継用小基板を追加
+
 ## Rev 1.0C release
 2021/JUL/09  
 RGBSへの音声パターンカット
