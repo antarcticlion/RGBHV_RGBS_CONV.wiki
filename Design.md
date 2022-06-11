@@ -35,12 +35,16 @@ XORゲートICを使用してHSYNC信号とVSYNC信号からCSYNC信号を作り
 ## 動作確認済機種
 ### Video signal src.
 - IBM-PC compatible (VGA)  
-- PC-8801mk2 (Digital RGB)  
-- PC-8801mk2MR/FH (Digital RGB/Analog RGB DA15)  
+- PC-8801mk2 (Digital RGB 8p)  
+- PC-8801mk2MR/FH (Digital RGB 8p/Analog RGB DA15)  
 - PC-9801DA/U2 (Analog RGB DA15)  
-- PC-9801VX41 (Digital RGB/Analog RGB DA15)  
-- X1 Turbo model40 (Digital RGB)  
-- X1 Turbo model30 (Digital RGB)  
+- PC-9801VX41 (Digital RGB 8p/Analog RGB DA15)  
+- X1 Turbo model40 (Digital RGB 8p)  
+- X1 Turbo model30 (Digital RGB 6p)  
+- MZ-700 (Digital RGB 8p)  
+- FM-7 (Digital RGB 8p)  
+- FM-new7 (Digital RGB 8p)  
+- BASIC Master Level 3 (Digital RGB 8p)  
 - Arcade-Game PCBs (クイズココロジー2／上海2／子育てクイズ マイエンジェル）
 - 上記の他、PC8001シリーズ(Digital RGB)で動作報告をいただいております。ありがとうございます。
 ### Video signal dst.
